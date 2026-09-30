@@ -64,6 +64,7 @@ Thumbs.db
 
 # Scratch and logs
 scratch/
+scratchpad/
 *.log
 
 # Kaggle dataset (~900 MB): download it instead, see README
