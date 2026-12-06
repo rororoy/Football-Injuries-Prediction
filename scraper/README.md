@@ -20,24 +20,24 @@ A robust, fault-tolerant Python scraper designed to extract comprehensive histor
 Run a small batch (e.g. 10 players) to verify connectivity, parsing, and checkpointing:
 
 ```bash
-/opt/homebrew/anaconda3/bin/python scraper/scrape_injuries.py --limit 10
+python scraper/scrape_injuries.py --limit 10
 ```
 
 ### 2. Full Run (or Background Execution)
 Run against all players with $\ge 1$ appearances in the dataset:
 
 ```bash
-/opt/homebrew/anaconda3/bin/python scraper/scrape_injuries.py
+python scraper/scrape_injuries.py
 ```
 
 To run in the background with output redirected to a log file:
 ```bash
-nohup /opt/homebrew/anaconda3/bin/python scraper/scrape_injuries.py > scraper/scraper.log 2>&1 &
+nohup python scraper/scrape_injuries.py > scraper/scraper.log 2>&1 &
 ```
 
 ### 3. Custom Rate Limiting & Options
 ```bash
-/opt/homebrew/anaconda3/bin/python scraper/scrape_injuries.py \
+python scraper/scrape_injuries.py \
     --min-delay 2.0 \
     --max-delay 4.0 \
     --min-appearances 10 \

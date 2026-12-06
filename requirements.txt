@@ -1,0 +1,14 @@
+# Tested with Python 3.14 (also ran on 3.13)
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+torch==2.15.0
+shap==0.54.1
+ipykernel==7.4.0
+
+# Only needed for the injury scrapers in scraper/ and src/
+beautifulsoup4
+httpx

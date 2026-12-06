@@ -7802,8 +7802,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Predicting-Football-Injuries-from-Public-Data">Predicting Football Injuries from Public Data<a class="anchor-link" href="#Predicting-Football-Injuries-from-Public-Data">¶</a></h1><p><em>Data Science Workshop · project proposal</em></p>
-<p>Kobi Atias - Roy Lavrov - Yagil Markusfeld</p>
+<h1 id="Predicting-Football-Injuries-from-Public-Data">Predicting Football Injuries from Public Data<a class="anchor-link" href="#Predicting-Football-Injuries-from-Public-Data">¶</a></h1><p><em>Data Science Workshop · final project</em></p>
+<p>Roy Lavrov - Yagil Markusfeld</p>
 </div>
 </div>
 </div>
@@ -7910,7 +7910,7 @@ European games, the time since his last comeback) and his club's recording style
 <h2 id="1.-Data-collection-and-Cleaning">1. Data collection and Cleaning<a class="anchor-link" href="#1.-Data-collection-and-Cleaning">¶</a></h2><hr/>
 <p>We downloaded the relevant datasets from <a href="https://www.kaggle.com/datasets/davidcariboo/player-scores">https://www.kaggle.com/datasets/davidcariboo/player-scores</a></p>
 <p>However this dataset doesn't contain injuries. Therefore we scraped the injuries dataset directly from Transfermarkt. We had to do it twice as some bug in the scraper appeared in the first attempt.</p>
-<p><strong>We chose, for the skeleton, to give an overview of the scraping process and not diving into the code.</strong></p>
+<p><strong>Here we give an overview of the scraping process. The scraper code is in <code>scraper/</code> (first round) and <code>src/scrape_injuries.py</code> (second round).</strong></p>
 <p>Our scraper builds each player's injury-page address from his Transfermarkt ID and reads the injury table row by row.
 It waits about two seconds between pages, pauses when the site answers "too many requests", and saves each player's
 injuries right away, so a run can be stopped and resumed. The first attempt read only the first page of each table

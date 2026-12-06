@@ -73,3 +73,6 @@ Data/Football Data from Transfermarket/
 # Local working data, not needed to run the notebooks
 Data/clean/
 Data/scrape/
+
+# Example projects from the course (other students' work): kept locally, not published
+examples/
